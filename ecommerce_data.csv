@@ -1,0 +1,101 @@
+order_id,category,region,payment_method,price,revenue,quantity
+1001,Electronics,South,UPI,15000,15000,1
+1002,Fashion,North,Credit Card,1200,2400,2
+1003,Grocery,East,Cash on Delivery,500,1500,3
+1004,Home,West,UPI,2500,5000,2
+1005,Electronics,North,Debit Card,8000,16000,2
+1006,Fashion,South,UPI,999,999,1
+1007,Grocery,West,Cash on Delivery,300,900,3
+1008,Home,East,Credit Card,4500,4500,1
+1009,Electronics,South,UPI,22000,22000,1
+1010,Fashion,North,Debit Card,1800,3600,2
+1011,Grocery,East,UPI,700,1400,2
+1012,Home,West,Credit Card,3200,6400,2
+1013,Beauty,South,UPI,799,1598,2
+1014,Sports,North,Debit Card,2500,2500,1
+1015,Electronics,East,Credit Card,12000,24000,2
+1016,Fashion,West,Cash on Delivery,1500,3000,2
+1017,Grocery,South,UPI,450,900,2
+1018,Home,North,Debit Card,6000,6000,1
+1019,Beauty,East,Credit Card,999,2997,3
+1020,Sports,West,UPI,3500,7000,2
+1021,Electronics,South,Debit Card,18000,18000,1
+1022,Fashion,North,UPI,2200,4400,2
+1023,Grocery,East,Credit Card,650,1950,3
+1024,Home,West,Cash on Delivery,2800,5600,2
+1025,Beauty,South,UPI,499,998,2
+1026,Sports,North,Credit Card,4200,4200,1
+1027,Electronics,East,Debit Card,9500,19000,2
+1028,Fashion,West,UPI,1300,2600,2
+1029,Grocery,South,Cash on Delivery,550,1100,2
+1030,Home,North,Credit Card,7200,7200,1
+1031,Beauty,East,UPI,899,1798,2
+1032,Sports,West,Debit Card,5100,10200,2
+1033,Electronics,South,Credit Card,14500,14500,1
+1034,Fashion,North,UPI,1700,3400,2
+1035,Grocery,East,Debit Card,750,2250,3
+1036,Home,West,UPI,3900,7800,2
+1037,Beauty,South,Credit Card,699,2097,3
+1038,Sports,North,Cash on Delivery,2800,5600,2
+1039,Electronics,East,UPI,21000,21000,1
+1040,Fashion,West,Debit Card,1100,2200,2
+1041,Grocery,South,UPI,480,1440,3
+1042,Home,North,Credit Card,5300,10600,2
+1043,Beauty,East,Cash on Delivery,599,1198,2
+1044,Sports,West,UPI,4700,4700,1
+1045,Electronics,South,Debit Card,16000,32000,2
+1046,Fashion,North,Credit Card,1400,2800,2
+1047,Grocery,East,UPI,620,1240,2
+1048,Home,West,Debit Card,3100,6200,2
+1049,Beauty,South,Credit Card,799,2397,3
+1050,Sports,North,UPI,3600,7200,2
+1051,Electronics,East,Cash on Delivery,12500,12500,1
+1052,Fashion,West,UPI,1900,3800,2
+1053,Grocery,South,Debit Card,530,1590,3
+1054,Home,North,Credit Card,4100,8200,2
+1055,Beauty,East,UPI,699,1398,2
+1056,Sports,West,Debit Card,5500,11000,2
+1057,Electronics,South,Credit Card,17500,17500,1
+1058,Fashion,North,UPI,1600,3200,2
+1059,Grocery,East,Cash on Delivery,710,2130,3
+1060,Home,West,UPI,2900,5800,2
+1061,Beauty,South,Debit Card,899,1798,2
+1062,Sports,North,Credit Card,4800,9600,2
+1063,Electronics,East,UPI,23000,23000,1
+1064,Fashion,West,Cash on Delivery,1250,2500,2
+1065,Grocery,South,UPI,460,920,2
+1066,Home,North,Debit Card,6700,6700,1
+1067,Beauty,East,Credit Card,549,1647,3
+1068,Sports,West,UPI,3900,7800,2
+1069,Electronics,South,Credit Card,9800,19600,2
+1070,Fashion,North,Debit Card,2100,4200,2
+1071,Grocery,East,UPI,590,1770,3
+1072,Home,West,Credit Card,3500,7000,2
+1073,Beauty,South,Cash on Delivery,749,1498,2
+1074,Sports,North,UPI,6100,6100,1
+1075,Electronics,East,Debit Card,14000,28000,2
+1076,Fashion,West,Credit Card,1550,3100,2
+1077,Grocery,South,UPI,520,1560,3
+1078,Home,North,Cash on Delivery,4600,9200,2
+1079,Beauty,East,UPI,999,1998,2
+1080,Sports,West,Debit Card,4300,8600,2
+1081,Electronics,South,Credit Card,20000,20000,1
+1082,Fashion,North,UPI,1750,3500,2
+1083,Grocery,East,Debit Card,680,1360,2
+1084,Home,West,UPI,5200,10400,2
+1085,Beauty,South,Credit Card,629,1887,3
+1086,Sports,North,Cash on Delivery,3400,6800,2
+1087,Electronics,East,UPI,15500,15500,1
+1088,Fashion,West,Debit Card,1450,2900,2
+1089,Grocery,South,Credit Card,610,1830,3
+1090,Home,North,UPI,3800,7600,2
+1091,Beauty,East,Debit Card,799,1598,2
+1092,Sports,West,Credit Card,5200,10400,2
+1093,Electronics,South,UPI,11800,23600,2
+1094,Fashion,North,Cash on Delivery,1350,2700,2
+1095,Grocery,East,UPI,570,1140,2
+1096,Home,West,Debit Card,6100,6100,1
+1097,Beauty,South,Credit Card,899,2697,3
+1098,Sports,North,UPI,4500,9000,2
+1099,Electronics,East,Credit Card,17000,17000,1
+1100,Fashion,West,Debit Card,1650,3300,2
